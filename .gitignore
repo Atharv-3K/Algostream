@@ -1,0 +1,19 @@
+# Environment variables - Contains secrets and API keys!
+.env
+
+# Python virtual environment
+venv/
+
+# Python bytecode cache
+__pycache__/
+
+# Local database storage
+pgdata/
+chroma_db/
+
+# Generated output files
+analysis_results/
+
+# Optional: If the 'data' folder contains large datasets
+# or downloaded files, uncomment the line below.
+# data/
